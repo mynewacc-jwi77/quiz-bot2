@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AI Answer Comparison",
+  "version": "1.0",
+  "description": "Extract questions and get answers from multiple AI services",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.groq.com/*",
+    "https://openrouter.ai/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Answer Comparison"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

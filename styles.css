@@ -1,0 +1,89 @@
+.ai-answer-overlay {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  background: white;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  max-width: 300px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.ai-answer-header {
+  font-size: 14px;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ai-answer-result {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.ai-answer-final {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Floating trigger button bottom-right */
+.ai-floating-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483646; /* atop */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ai-floating-btn:hover { filter: brightness(1.05); }
+
+/* Answers panel bottom-right */
+.ai-answers-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 68px;
+  z-index: 2147483646;
+  width: 340px;
+  max-height: 60vh;
+  overflow: auto;
+  background: #fff;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.2);
+  padding: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.ai-answers-panel .hdr { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; }
+.ai-answers-panel .hdr .title { font-weight:700; color:#667eea; }
+.ai-answers-panel .controls { display:flex; gap:8px; align-items:center; }
+.ai-answers-panel .q { margin:6px 0; padding:8px; background:#f8f9fa; border:1px solid #eee; border-radius:8px; }
+.ai-answers-panel .q .qt { font-weight:600; margin-bottom:4px; }
+.ai-answers-panel .q .opt { color:#555; font-size:12px; }
+.ai-answers-panel .q .ans { margin-top:6px; font-weight:600; color:#333; }
+.ai-answers-panel .row { display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-top:6px; }
+.ai-answers-panel .btn { background:#667eea; color:#fff; border:none; border-radius:6px; padding:6px 8px; cursor:pointer; font-size:12px; }
+.ai-answers-panel .btn.secondary { background:#6b7280; }
+.ai-answers-panel .btn.warn { background:#ef4444; }
